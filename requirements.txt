@@ -1,0 +1,8 @@
+google-generativeai==0.7.2
+python-dotenv==1.0.1
+requests==2.32.3
+PyYAML==6.0.2
+autogen-agentchat==0.3.2
+openai==1.3.0
+markdown==3.5.1
+colorama==0.4.6
